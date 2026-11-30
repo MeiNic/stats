@@ -7,17 +7,12 @@
       "languages": [
         {
           "name": "Rust",
-          "size": 475975,
+          "size": 1008708,
           "color": "#dea584"
-        },
-        {
-          "name": "RenderScript",
-          "size": 1,
-          "color": null
         }
       ],
       "lines_changed": 0,
-      "views": 259,
+      "views": 120,
       "private": true
     },
     {
@@ -27,17 +22,17 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 699106,
+          "size": 715422,
           "color": "#3178c6"
         },
         {
           "name": "HTML",
-          "size": 105880,
+          "size": 107315,
           "color": "#e34c26"
         },
         {
           "name": "CSS",
-          "size": 20775,
+          "size": 21037,
           "color": "#663399"
         },
         {
@@ -57,8 +52,58 @@
         }
       ],
       "lines_changed": 0,
-      "views": 57,
+      "views": 42,
       "private": false
+    },
+    {
+      "name": "MeiNic/nixos-config",
+      "stars": 1,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "Nix",
+          "size": 73562,
+          "color": "#7e7eff"
+        },
+        {
+          "name": "Shell",
+          "size": 9828,
+          "color": "#89e051"
+        }
+      ],
+      "lines_changed": 11027,
+      "views": 22,
+      "private": true
+    },
+    {
+      "name": "JDAV-Bayern/backend",
+      "stars": 0,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "Python",
+          "size": 111404,
+          "color": "#3572A5"
+        },
+        {
+          "name": "Dockerfile",
+          "size": 1323,
+          "color": "#384d54"
+        },
+        {
+          "name": "Mako",
+          "size": 635,
+          "color": "#7e858d"
+        },
+        {
+          "name": "Makefile",
+          "size": 293,
+          "color": "#427819"
+        }
+      ],
+      "lines_changed": 0,
+      "views": 18,
+      "private": true
     },
     {
       "name": "Adler-Ente/IoT",
@@ -72,8 +117,18 @@
         },
         {
           "name": "Rust",
-          "size": 199255,
+          "size": 555140,
           "color": "#dea584"
+        },
+        {
+          "name": "Shell",
+          "size": 13825,
+          "color": "#89e051"
+        },
+        {
+          "name": "Python",
+          "size": 8112,
+          "color": "#3572A5"
         },
         {
           "name": "Typst",
@@ -81,19 +136,9 @@
           "color": "#239dad"
         },
         {
-          "name": "Shell",
-          "size": 7535,
-          "color": "#89e051"
-        },
-        {
           "name": "Nix",
-          "size": 5784,
+          "size": 7019,
           "color": "#7e7eff"
-        },
-        {
-          "name": "Python",
-          "size": 1633,
-          "color": "#3572A5"
         },
         {
           "name": "Dockerfile",
@@ -101,8 +146,8 @@
           "color": "#384d54"
         }
       ],
-      "lines_changed": 19889,
-      "views": 15,
+      "lines_changed": 30501,
+      "views": 6,
       "private": true
     },
     {
@@ -112,7 +157,7 @@
       "languages": [
         {
           "name": "Markdown",
-          "size": 2122770,
+          "size": 2163110,
           "color": "#083fa1"
         },
         {
@@ -122,12 +167,12 @@
         },
         {
           "name": "Typst",
-          "size": 125230,
+          "size": 206587,
           "color": "#239dad"
         },
         {
           "name": "TeX",
-          "size": 73497,
+          "size": 79657,
           "color": "#3D6117"
         },
         {
@@ -166,39 +211,49 @@
           "color": "#89e051"
         }
       ],
-      "lines_changed": 66542,
+      "lines_changed": 66585,
       "views": 6,
       "private": true
     },
     {
-      "name": "JDAV-Bayern/backend",
-      "stars": 0,
-      "forks": 0,
+      "name": "MeiNic/MenschAergereDichNicht",
+      "stars": 4,
+      "forks": 1,
       "languages": [
         {
-          "name": "Python",
-          "size": 106106,
-          "color": "#3572A5"
+          "name": "Java",
+          "size": 158201,
+          "color": "#b07219"
         },
         {
-          "name": "Dockerfile",
-          "size": 1323,
-          "color": "#384d54"
-        },
-        {
-          "name": "Mako",
-          "size": 635,
-          "color": "#7e858d"
-        },
-        {
-          "name": "Makefile",
-          "size": 293,
-          "color": "#427819"
+          "name": "Nix",
+          "size": 872,
+          "color": "#7e7eff"
         }
       ],
       "lines_changed": 0,
-      "views": 4,
-      "private": true
+      "views": 5,
+      "private": false
+    },
+    {
+      "name": "Jonnick92/Monopoly_Holdings",
+      "stars": 3,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "HTML",
+          "size": 140976,
+          "color": "#e34c26"
+        },
+        {
+          "name": "TypeScript",
+          "size": 12446,
+          "color": "#3178c6"
+        }
+      ],
+      "lines_changed": 6,
+      "views": 2,
+      "private": false
     },
     {
       "name": "MeiNic/dav-neuland-maillinglist-automation",
@@ -222,16 +277,7 @@
         }
       ],
       "lines_changed": 118161,
-      "views": 3,
-      "private": false
-    },
-    {
-      "name": "MeiNic/MeiNic",
-      "stars": 0,
-      "forks": 0,
-      "languages": [],
-      "lines_changed": 36,
-      "views": 3,
+      "views": 2,
       "private": false
     },
     {
@@ -295,42 +341,31 @@
       "private": true
     },
     {
-      "name": "MeiNic/MenschAergereDichNicht",
-      "stars": 4,
-      "forks": 1,
-      "languages": [
-        {
-          "name": "Java",
-          "size": 158201,
-          "color": "#b07219"
-        },
-        {
-          "name": "Nix",
-          "size": 872,
-          "color": "#7e7eff"
-        }
-      ],
-      "lines_changed": 0,
-      "views": 0,
+      "name": "MeiNic/MeiNic",
+      "stars": 0,
+      "forks": 0,
+      "languages": [],
+      "lines_changed": 36,
+      "views": 1,
       "private": false
     },
     {
-      "name": "Jonnick92/Monopoly_Holdings",
-      "stars": 3,
+      "name": "MeiNic/imap-sort",
+      "stars": 0,
       "forks": 0,
       "languages": [
         {
-          "name": "HTML",
-          "size": 140976,
-          "color": "#e34c26"
+          "name": "Python",
+          "size": 52460,
+          "color": "#3572A5"
         },
         {
-          "name": "TypeScript",
-          "size": 12446,
-          "color": "#3178c6"
+          "name": "Nix",
+          "size": 5980,
+          "color": "#7e7eff"
         }
       ],
-      "lines_changed": 6,
+      "lines_changed": 2397,
       "views": 0,
       "private": false
     },
@@ -463,9 +498,9 @@
     "nico@meinic.de",
     "nico.meissner2006@gmail.com"
   ],
-  "repo_contributions": 20,
-  "issue_contributions": 427,
-  "commit_contributions": 384,
-  "pr_contributions": 175,
-  "review_contributions": 117
+  "repo_contributions": 23,
+  "issue_contributions": 429,
+  "commit_contributions": 484,
+  "pr_contributions": 177,
+  "review_contributions": 123
 }
