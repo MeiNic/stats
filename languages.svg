@@ -134,46 +134,46 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #083fa1; 
-  width: 22.584%;
+  width: 22.569%;
 " class="progress-item"></span><span style="
   background-color: #4F5D95; 
-  width: 21.877%;
+  width: 21.863%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 19.212%;
+  width: 19.200%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 12.976%;
+  width: 12.967%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 5.326%;
+  width: 5.323%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 4.691%;
+  width: 4.688%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 2.703%;
+  width: 2.701%;
 " class="progress-item"></span><span style="
   background-color: #239dad; 
-  width: 2.214%;
+  width: 2.212%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 1.717%;
+  width: 1.716%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 1.611%;
+  width: 1.610%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
   width: 1.192%;
 " class="progress-item"></span><span style="
   background-color: #7e7eff; 
-  width: 0.912%;
+  width: 0.959%;
 " class="progress-item"></span><span style="
   background-color: #3D6117; 
-  width: 0.823%;
+  width: 0.822%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.636%;
+  width: 0.635%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.417%;
@@ -199,6 +199,9 @@ div.ellipsis {
   background-color: #427819; 
   width: 0.055%;
 " class="progress-item"></span><span style="
+  background-color: #44a51c; 
+  width: 0.015%;
+" class="progress-item"></span><span style="
   background-color: #7e858d; 
   width: 0.007%;
 " class="progress-item"></span>
@@ -221,7 +224,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Markdown</span>
-  <span class="percent">22.58%</span>
+  <span class="percent">22.57%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -237,7 +240,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">PHP</span>
-  <span class="percent">21.88%</span>
+  <span class="percent">21.86%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -253,7 +256,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">19.21%</span>
+  <span class="percent">19.20%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -269,7 +272,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">12.98%</span>
+  <span class="percent">12.97%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -285,7 +288,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">5.33%</span>
+  <span class="percent">5.32%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -397,7 +400,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Nix</span>
-  <span class="percent">0.91%</span>
+  <span class="percent">0.96%</span>
 </li>
 <li style="animation-delay: 1950ms;">
   <svg 
@@ -560,6 +563,22 @@ div.ellipsis {
   <span class="percent">0.06%</span>
 </li>
 <li style="animation-delay: 3450ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #44a51c;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">QML</span>
+  <span class="percent">0.02%</span>
+</li>
+<li style="animation-delay: 3600ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
