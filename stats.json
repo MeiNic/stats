@@ -7,12 +7,12 @@
       "languages": [
         {
           "name": "Rust",
-          "size": 1008708,
+          "size": 1058661,
           "color": "#dea584"
         }
       ],
       "lines_changed": 0,
-      "views": 120,
+      "views": 116,
       "private": true
     },
     {
@@ -52,28 +52,57 @@
         }
       ],
       "lines_changed": 0,
-      "views": 42,
+      "views": 37,
       "private": false
     },
     {
-      "name": "MeiNic/nixos-config",
+      "name": "MeiNic/imap-sort",
       "stars": 1,
       "forks": 0,
       "languages": [
         {
-          "name": "Nix",
-          "size": 73562,
-          "color": "#7e7eff"
+          "name": "Python",
+          "size": 52460,
+          "color": "#3572A5"
         },
         {
-          "name": "Shell",
-          "size": 9828,
-          "color": "#89e051"
+          "name": "Nix",
+          "size": 6081,
+          "color": "#7e7eff"
         }
       ],
-      "lines_changed": 11027,
-      "views": 22,
-      "private": true
+      "lines_changed": 2397,
+      "views": 15,
+      "private": false
+    },
+    {
+      "name": "MeiNic/MenschAergereDichNicht",
+      "stars": 4,
+      "forks": 1,
+      "languages": [
+        {
+          "name": "Java",
+          "size": 158201,
+          "color": "#b07219"
+        },
+        {
+          "name": "Nix",
+          "size": 872,
+          "color": "#7e7eff"
+        }
+      ],
+      "lines_changed": 0,
+      "views": 8,
+      "private": false
+    },
+    {
+      "name": "MeiNic/MeiNic",
+      "stars": 0,
+      "forks": 0,
+      "languages": [],
+      "lines_changed": 36,
+      "views": 6,
+      "private": false
     },
     {
       "name": "JDAV-Bayern/backend",
@@ -102,7 +131,32 @@
         }
       ],
       "lines_changed": 0,
-      "views": 18,
+      "views": 4,
+      "private": true
+    },
+    {
+      "name": "MeiNic/nixos-config",
+      "stars": 1,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "Nix",
+          "size": 70351,
+          "color": "#7e7eff"
+        },
+        {
+          "name": "Shell",
+          "size": 9828,
+          "color": "#89e051"
+        },
+        {
+          "name": "QML",
+          "size": 1454,
+          "color": "#44a51c"
+        }
+      ],
+      "lines_changed": 12236,
+      "views": 3,
       "private": true
     },
     {
@@ -117,18 +171,23 @@
         },
         {
           "name": "Rust",
-          "size": 555140,
+          "size": 621545,
           "color": "#dea584"
         },
         {
+          "name": "Python",
+          "size": 46360,
+          "color": "#3572A5"
+        },
+        {
           "name": "Shell",
-          "size": 13825,
+          "size": 16890,
           "color": "#89e051"
         },
         {
-          "name": "Python",
-          "size": 8112,
-          "color": "#3572A5"
+          "name": "Nix",
+          "size": 15866,
+          "color": "#7e7eff"
         },
         {
           "name": "Typst",
@@ -136,103 +195,68 @@
           "color": "#239dad"
         },
         {
-          "name": "Nix",
-          "size": 7019,
-          "color": "#7e7eff"
-        },
-        {
           "name": "Dockerfile",
-          "size": 302,
+          "size": 1537,
           "color": "#384d54"
         }
       ],
-      "lines_changed": 30501,
-      "views": 6,
+      "lines_changed": 46727,
+      "views": 3,
       "private": true
     },
     {
-      "name": "Adler-Ente/lerndokumente",
+      "name": "MeiNic/github-stats-anhanced",
       "stars": 0,
       "forks": 0,
       "languages": [
         {
-          "name": "Markdown",
-          "size": 2163110,
-          "color": "#083fa1"
-        },
-        {
-          "name": "Jupyter Notebook",
-          "size": 454134,
-          "color": "#DA5B0B"
-        },
-        {
-          "name": "Typst",
-          "size": 206587,
-          "color": "#239dad"
-        },
-        {
-          "name": "TeX",
-          "size": 79657,
-          "color": "#3D6117"
-        },
-        {
-          "name": "HTML",
-          "size": 53730,
-          "color": "#e34c26"
-        },
-        {
-          "name": "Python",
-          "size": 40581,
-          "color": "#3572A5"
-        },
-        {
-          "name": "JavaScript",
-          "size": 16611,
-          "color": "#f1e05a"
-        },
-        {
-          "name": "CSS",
-          "size": 13923,
-          "color": "#663399"
-        },
-        {
-          "name": "PHP",
-          "size": 11131,
-          "color": "#4F5D95"
-        },
-        {
-          "name": "Java",
-          "size": 8050,
-          "color": "#b07219"
-        },
-        {
-          "name": "Shell",
-          "size": 304,
-          "color": "#89e051"
-        }
-      ],
-      "lines_changed": 66585,
-      "views": 6,
-      "private": true
-    },
-    {
-      "name": "MeiNic/MenschAergereDichNicht",
-      "stars": 4,
-      "forks": 1,
-      "languages": [
-        {
-          "name": "Java",
-          "size": 158201,
-          "color": "#b07219"
-        },
-        {
-          "name": "Nix",
-          "size": 872,
-          "color": "#7e7eff"
+          "name": "Zig",
+          "size": 61529,
+          "color": "#ec915c"
         }
       ],
       "lines_changed": 0,
-      "views": 5,
+      "views": 2,
+      "private": false
+    },
+    {
+      "name": "OfficerYoda/basf-hackathon",
+      "stars": 0,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 153696,
+          "color": "#3178c6"
+        },
+        {
+          "name": "Go",
+          "size": 115451,
+          "color": "#00ADD8"
+        },
+        {
+          "name": "HTML",
+          "size": 17113,
+          "color": "#e34c26"
+        },
+        {
+          "name": "Makefile",
+          "size": 5062,
+          "color": "#427819"
+        },
+        {
+          "name": "CSS",
+          "size": 1223,
+          "color": "#663399"
+        },
+        {
+          "name": "JavaScript",
+          "size": 105,
+          "color": "#f1e05a"
+        }
+      ],
+      "lines_changed": 0,
+      "views": 1,
       "private": false
     },
     {
@@ -252,32 +276,7 @@
         }
       ],
       "lines_changed": 6,
-      "views": 2,
-      "private": false
-    },
-    {
-      "name": "MeiNic/dav-neuland-maillinglist-automation",
-      "stars": 0,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "PHP",
-          "size": 2089429,
-          "color": "#4F5D95"
-        },
-        {
-          "name": "Shell",
-          "size": 1063,
-          "color": "#89e051"
-        },
-        {
-          "name": "Nix",
-          "size": 453,
-          "color": "#7e7eff"
-        }
-      ],
-      "lines_changed": 118161,
-      "views": 2,
+      "views": 0,
       "private": false
     },
     {
@@ -337,90 +336,96 @@
         }
       ],
       "lines_changed": 174584,
-      "views": 1,
+      "views": 0,
       "private": true
     },
     {
-      "name": "MeiNic/MeiNic",
-      "stars": 0,
-      "forks": 0,
-      "languages": [],
-      "lines_changed": 36,
-      "views": 1,
-      "private": false
-    },
-    {
-      "name": "MeiNic/imap-sort",
+      "name": "Adler-Ente/lerndokumente",
       "stars": 0,
       "forks": 0,
       "languages": [
         {
-          "name": "Python",
-          "size": 52460,
-          "color": "#3572A5"
+          "name": "Markdown",
+          "size": 2216115,
+          "color": "#083fa1"
         },
         {
-          "name": "Nix",
-          "size": 5980,
-          "color": "#7e7eff"
-        }
-      ],
-      "lines_changed": 2397,
-      "views": 0,
-      "private": false
-    },
-    {
-      "name": "OfficerYoda/basf-hackathon",
-      "stars": 0,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "TypeScript",
-          "size": 153696,
-          "color": "#3178c6"
+          "name": "Jupyter Notebook",
+          "size": 454134,
+          "color": "#DA5B0B"
         },
         {
-          "name": "Go",
-          "size": 115451,
-          "color": "#00ADD8"
+          "name": "Typst",
+          "size": 235339,
+          "color": "#239dad"
+        },
+        {
+          "name": "TeX",
+          "size": 82338,
+          "color": "#3D6117"
         },
         {
           "name": "HTML",
-          "size": 17113,
+          "size": 53730,
           "color": "#e34c26"
         },
         {
-          "name": "Makefile",
-          "size": 5062,
-          "color": "#427819"
-        },
-        {
-          "name": "CSS",
-          "size": 1223,
-          "color": "#663399"
+          "name": "Python",
+          "size": 40581,
+          "color": "#3572A5"
         },
         {
           "name": "JavaScript",
-          "size": 105,
+          "size": 16611,
           "color": "#f1e05a"
+        },
+        {
+          "name": "CSS",
+          "size": 13923,
+          "color": "#663399"
+        },
+        {
+          "name": "PHP",
+          "size": 11131,
+          "color": "#4F5D95"
+        },
+        {
+          "name": "Java",
+          "size": 8050,
+          "color": "#b07219"
+        },
+        {
+          "name": "Shell",
+          "size": 304,
+          "color": "#89e051"
         }
       ],
-      "lines_changed": 0,
+      "lines_changed": 67877,
       "views": 0,
-      "private": false
+      "private": true
     },
     {
-      "name": "MeiNic/github-stats-anhanced",
+      "name": "MeiNic/dav-neuland-maillinglist-automation",
       "stars": 0,
       "forks": 0,
       "languages": [
         {
-          "name": "Zig",
-          "size": 61529,
-          "color": "#ec915c"
+          "name": "PHP",
+          "size": 2089429,
+          "color": "#4F5D95"
+        },
+        {
+          "name": "Shell",
+          "size": 1063,
+          "color": "#89e051"
+        },
+        {
+          "name": "Nix",
+          "size": 453,
+          "color": "#7e7eff"
         }
       ],
-      "lines_changed": 0,
+      "lines_changed": 118161,
       "views": 0,
       "private": false
     },
@@ -500,7 +505,7 @@
   ],
   "repo_contributions": 23,
   "issue_contributions": 429,
-  "commit_contributions": 484,
-  "pr_contributions": 177,
-  "review_contributions": 123
+  "commit_contributions": 531,
+  "pr_contributions": 180,
+  "review_contributions": 132
 }
