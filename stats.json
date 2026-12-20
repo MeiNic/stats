@@ -12,7 +12,7 @@
         }
       ],
       "lines_changed": 0,
-      "views": 116,
+      "views": 121,
       "private": true
     },
     {
@@ -52,27 +52,7 @@
         }
       ],
       "lines_changed": 0,
-      "views": 37,
-      "private": false
-    },
-    {
-      "name": "MeiNic/imap-sort",
-      "stars": 1,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "Python",
-          "size": 52460,
-          "color": "#3572A5"
-        },
-        {
-          "name": "Nix",
-          "size": 6081,
-          "color": "#7e7eff"
-        }
-      ],
-      "lines_changed": 2397,
-      "views": 15,
+      "views": 35,
       "private": false
     },
     {
@@ -92,16 +72,7 @@
         }
       ],
       "lines_changed": 0,
-      "views": 8,
-      "private": false
-    },
-    {
-      "name": "MeiNic/MeiNic",
-      "stars": 0,
-      "forks": 0,
-      "languages": [],
-      "lines_changed": 36,
-      "views": 6,
+      "views": 23,
       "private": false
     },
     {
@@ -135,6 +106,70 @@
       "private": true
     },
     {
+      "name": "MeiNic/MeiNic",
+      "stars": 0,
+      "forks": 0,
+      "languages": [],
+      "lines_changed": 36,
+      "views": 4,
+      "private": false
+    },
+    {
+      "name": "Adler-Ente/IoT",
+      "stars": 0,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "G-code",
+          "size": 10371874,
+          "color": "#D08CF2"
+        },
+        {
+          "name": "Rust",
+          "size": 905237,
+          "color": "#dea584"
+        },
+        {
+          "name": "Python",
+          "size": 208971,
+          "color": "#3572A5"
+        },
+        {
+          "name": "Nix",
+          "size": 25490,
+          "color": "#7e7eff"
+        },
+        {
+          "name": "CSS",
+          "size": 23049,
+          "color": "#663399"
+        },
+        {
+          "name": "Shell",
+          "size": 16890,
+          "color": "#89e051"
+        },
+        {
+          "name": "Typst",
+          "size": 7722,
+          "color": "#239dad"
+        },
+        {
+          "name": "Dockerfile",
+          "size": 2195,
+          "color": "#384d54"
+        },
+        {
+          "name": "HTML",
+          "size": 1004,
+          "color": "#e34c26"
+        }
+      ],
+      "lines_changed": 62561,
+      "views": 2,
+      "private": true
+    },
+    {
       "name": "MeiNic/nixos-config",
       "stars": 1,
       "forks": 0,
@@ -156,128 +191,8 @@
         }
       ],
       "lines_changed": 12236,
-      "views": 3,
-      "private": true
-    },
-    {
-      "name": "Adler-Ente/IoT",
-      "stars": 0,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "G-code",
-          "size": 10371874,
-          "color": "#D08CF2"
-        },
-        {
-          "name": "Rust",
-          "size": 621545,
-          "color": "#dea584"
-        },
-        {
-          "name": "Python",
-          "size": 46360,
-          "color": "#3572A5"
-        },
-        {
-          "name": "Shell",
-          "size": 16890,
-          "color": "#89e051"
-        },
-        {
-          "name": "Nix",
-          "size": 15866,
-          "color": "#7e7eff"
-        },
-        {
-          "name": "Typst",
-          "size": 7722,
-          "color": "#239dad"
-        },
-        {
-          "name": "Dockerfile",
-          "size": 1537,
-          "color": "#384d54"
-        }
-      ],
-      "lines_changed": 46727,
-      "views": 3,
-      "private": true
-    },
-    {
-      "name": "MeiNic/github-stats-anhanced",
-      "stars": 0,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "Zig",
-          "size": 61529,
-          "color": "#ec915c"
-        }
-      ],
-      "lines_changed": 0,
-      "views": 2,
-      "private": false
-    },
-    {
-      "name": "OfficerYoda/basf-hackathon",
-      "stars": 0,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "TypeScript",
-          "size": 153696,
-          "color": "#3178c6"
-        },
-        {
-          "name": "Go",
-          "size": 115451,
-          "color": "#00ADD8"
-        },
-        {
-          "name": "HTML",
-          "size": 17113,
-          "color": "#e34c26"
-        },
-        {
-          "name": "Makefile",
-          "size": 5062,
-          "color": "#427819"
-        },
-        {
-          "name": "CSS",
-          "size": 1223,
-          "color": "#663399"
-        },
-        {
-          "name": "JavaScript",
-          "size": 105,
-          "color": "#f1e05a"
-        }
-      ],
-      "lines_changed": 0,
       "views": 1,
-      "private": false
-    },
-    {
-      "name": "Jonnick92/Monopoly_Holdings",
-      "stars": 3,
-      "forks": 0,
-      "languages": [
-        {
-          "name": "HTML",
-          "size": 140976,
-          "color": "#e34c26"
-        },
-        {
-          "name": "TypeScript",
-          "size": 12446,
-          "color": "#3178c6"
-        }
-      ],
-      "lines_changed": 6,
-      "views": 0,
-      "private": false
+      "private": true
     },
     {
       "name": "Adler-Ente/fullstack_minesweeper",
@@ -336,8 +251,63 @@
         }
       ],
       "lines_changed": 174584,
-      "views": 0,
+      "views": 1,
       "private": true
+    },
+    {
+      "name": "MeiNic/github-stats-anhanced",
+      "stars": 0,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "Zig",
+          "size": 61529,
+          "color": "#ec915c"
+        }
+      ],
+      "lines_changed": 0,
+      "views": 1,
+      "private": false
+    },
+    {
+      "name": "Jonnick92/Monopoly_Holdings",
+      "stars": 3,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "HTML",
+          "size": 140976,
+          "color": "#e34c26"
+        },
+        {
+          "name": "TypeScript",
+          "size": 12446,
+          "color": "#3178c6"
+        }
+      ],
+      "lines_changed": 6,
+      "views": 0,
+      "private": false
+    },
+    {
+      "name": "MeiNic/imap-sort",
+      "stars": 1,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "Python",
+          "size": 52460,
+          "color": "#3572A5"
+        },
+        {
+          "name": "Nix",
+          "size": 6081,
+          "color": "#7e7eff"
+        }
+      ],
+      "lines_changed": 2397,
+      "views": 0,
+      "private": false
     },
     {
       "name": "Adler-Ente/lerndokumente",
@@ -346,7 +316,7 @@
       "languages": [
         {
           "name": "Markdown",
-          "size": 2216115,
+          "size": 2251747,
           "color": "#083fa1"
         },
         {
@@ -356,12 +326,12 @@
         },
         {
           "name": "Typst",
-          "size": 235339,
+          "size": 277745,
           "color": "#239dad"
         },
         {
           "name": "TeX",
-          "size": 82338,
+          "size": 86287,
           "color": "#3D6117"
         },
         {
@@ -400,9 +370,49 @@
           "color": "#89e051"
         }
       ],
-      "lines_changed": 67877,
+      "lines_changed": 68635,
       "views": 0,
       "private": true
+    },
+    {
+      "name": "OfficerYoda/basf-hackathon",
+      "stars": 0,
+      "forks": 0,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 153696,
+          "color": "#3178c6"
+        },
+        {
+          "name": "Go",
+          "size": 115451,
+          "color": "#00ADD8"
+        },
+        {
+          "name": "HTML",
+          "size": 17113,
+          "color": "#e34c26"
+        },
+        {
+          "name": "Makefile",
+          "size": 5062,
+          "color": "#427819"
+        },
+        {
+          "name": "CSS",
+          "size": 1223,
+          "color": "#663399"
+        },
+        {
+          "name": "JavaScript",
+          "size": 105,
+          "color": "#f1e05a"
+        }
+      ],
+      "lines_changed": 0,
+      "views": 0,
+      "private": false
     },
     {
       "name": "MeiNic/dav-neuland-maillinglist-automation",
@@ -505,7 +515,7 @@
   ],
   "repo_contributions": 23,
   "issue_contributions": 429,
-  "commit_contributions": 531,
-  "pr_contributions": 180,
-  "review_contributions": 132
+  "commit_contributions": 583,
+  "pr_contributions": 182,
+  "review_contributions": 135
 }
